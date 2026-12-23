@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel-booking</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <a href="index.html"><span><i class="fa-solid fa-bed"></i></span> Home<span>Stay</span></a>
+        </div>
+       <div>    
+            <ul class="nav-links">
+                <li>
+                    <a href="#home">Home</a>
+                </li>
+                <li>
+                    <a href="#about">About</a>
+                </li>
+                <li>
+                    <a href="#service">Service</a>
+                </li>
+                <li>
+                    <a href="#contact">Contact</a>
+                </li>
+            </ul>    
+       </div>
+       <!-- nút login -->
+       <a href="login.html" class="nav-btn">Login</a>
+    </nav>
+
+
+    <section class="hero-section" id="home">
+        <div class="hero-content">
+            <h1>"Discover Your Perfect Stay".</h1>
+            <h3>"LUXURY STAYS, UNFORGETTABLE EXPERIENCES".</h3>
+            <p>"Experience world-class hospitality with breathtaking views and exceptional service". Your dream vacation starts here 
+                with beautiful rooms and unforgattable experience.
+            </p>
+            <a href="booking.html" class="hero-btn">Book Your Stay</a>
+        </div>
+        
+    </section>
+    
+        <!-- Check in, checkout  -->
+    <section class="search-section">
+        <div class="search-bar">
+    
+            <div class="search-item">
+                <label for="checkin">Check-in</label>
+                <input type="date" id="checkin">
+            </div>
+    
+            <div class="search-item">
+                <label for="checkout">Check-out</label>
+                <input type="date" id="checkout">
+            </div>
+    
+            <div class="search-item">
+                <label for="guests">Guests</label>
+                <select id="guests">
+                    <option>1 Guest</option>
+                    <option>2 Guests</option>
+                    <option>3 Guests</option>
+                    <option>4 Guests</option>
+                    <option>5+ Guests</option>
+                </select>
+            </div>
+    
+            <button class="search-btn">Search Rooms</button>
+    
+        </div>
+    </section>
+
+
+    <section class="room-section" id="service">
+        <div class="room-content">
+            <h2>Our Exclusive Rooms</h2>
+            <p>Discover our collection of beautifully designed rooms and luxurious suites, 
+                crafted to provide exceptional comfort, elegance, and unforgettable experiences during your stay. 😎</p>
+        </div>
+        <div class="room-grid">
+
+    
+            <div class="room-card">
+                <img src="img/room1.jpg" alt="Deluxe Room">
+                <h3>Deluxe Room</h3>
+                <p>⭐ 4.8 (2.5k Reviews)</p>
+                <p>Comfortable room with modern amenities and elegant interiors.</p>
+                <h2>$99 / night</h2>
+                <a href="#">View Details</a>
+            </div>
+
+            
+            <div class="room-card">
+                <img src="img/room2.jpg" alt="Premium Room">
+                <h3>Premium Room</h3>
+                <p>⭐ 4.8 (1.8k Reviews)</p>
+                <p>Spacious room with beautiful city views and premium comfort.</p>
+                <h2>$129 / night</h2>
+                <a href="#">View Details</a>
+            </div>
+
+   
+            <div class="room-card">
+                <img src="img/room3.jpg" alt="Luxury Suite">
+                <h3>Luxury Suite</h3>
+                <p>⭐ 4.9 (1.2k Reviews)</p>
+                <p>Elegant suite with a private lounge and luxurious interiors.</p>
+                <h2>$199 / night</h2>
+                <a href="#">View Details</a>
+            </div>
+
+    
+            <div class="room-card">
+                <img src="img/room4.jpg" alt="Royal Suite">
+                <h3>Royal Suite</h3>
+                <p>⭐ 4.9 (856 Reviews)</p>
+                <p>Experience ultimate luxury with spacious interiors.</p>
+                <h2>$299 / night</h2>
+                <a href="#">View Details</a>
+            </div>
+
+   
+            <div class="room-card">
+                <img src="img/room5.jpg" alt="Ocean View Room">
+                <h3>Ocean View Room</h3>
+                <p>⭐ 4.7 (920 Reviews)</p>
+                <p>Wake up to breathtaking ocean views and fresh sea breeze.</p>
+                <h2>$159 / night</h2>
+                <a href="#">View Details</a>
+            </div>
+
+    
+            <div class="room-card">
+                <img src="img/room6.jpg" alt="Garden Suite">
+                <h3>Garden Suite</h3>
+                <p>⭐ 4.8 (780 Reviews)</p>
+                <p>Relax in a peaceful suite surrounded by beautiful gardens.</p>
+                <h2>$179 / night</h2>
+                <a href="#">View Details</a>
+            </div>
+
+   
+            <div class="room-card">
+                <img src="img/room7.jpg" alt="Executive Room">
+                <h3>Executive Room</h3>
+                <p>⭐ 4.6 (650 Reviews)</p>
+                <p>A stylish room designed for business and relaxation.</p>
+                <h2>$139 / night</h2>
+                <a href="#">View Details</a>
+            </div>
+
+   
+            <div class="room-card">
+                <img src="img/room8.jpg" alt="Family Suite">
+                <h3>Family Suite</h3>
+                <p>⭐ 4.9 (1.1k Reviews)</p>
+                <p>A spacious family-friendly suite with extra comfort.</p>
+                <h2>$229 / night</h2>
+                <a href="#">View Details</a>
+            </div>
+
+   
+            <div class="room-card">
+                <img src="img/room9.jpg" alt="Honeymoon Suite">
+                <h3>Honeymoon Suite</h3>
+                <p>⭐ 5.0 (540 Reviews)</p>
+                <p>A romantic escape with elegant decor and beautiful views.</p>
+                <h2>$249 / night</h2>
+                <a href="#">View Details</a>
+            </div>
+
+    
+            <div class="room-card">
+                <img src="img/room10.jpg" alt="Pool Villa">
+                <h3>Pool Villa</h3>
+                <p>⭐ 4.9 (720 Reviews)</p>
+                <p>Enjoy complete privacy with your own private swimming pool.</p>
+                <h2>$349 / night</h2>
+                <a href="#">View Details</a>
+            </div>
+
+    
+            <div class="room-card">
+                <img src="img/room11.jpg" alt="Mountain View Room">
+                <h3>Mountain View Room</h3>
+                <p>⭐ 4.7 (480 Reviews)</p>
+                <p>Enjoy stunning mountain scenery from your private balcony.</p>
+                <h2>$169 / night</h2>
+                <a href="#">View Details</a>
+            </div>
+
+    
+            <div class="room-card">
+                <img src="img/room12.jpg" alt="Presidential Suite">
+                <h3>Presidential Suite</h3>
+                <p>⭐ 5.0 (390 Reviews)</p>
+                <p>The ultimate luxury experience with exclusive facilities.</p>
+                <h2>$499 / night</h2>
+                <a href="#">View Details</a>
+            </div>
+
+        </div>        
+    </section>
+<!-- Service -->
+    <section class="about-section" id="about">
+        <div class="about-content">
+            <h1>WHY CHOOSE US?</h1>
+            <h2>Your Perfect Choice of Comfort</h2>
+            <p>We go beyond expections to make every stay comfortable, memorable and truly special.</p>
+        </div>
+        <div class="about-grid">
+            
+            <div class="choose-card">
+                
+                <h3><i class="fa-solid fa-gem"></i> Luxury Comfort</h3>
+                <p>Premium amenities for a relaxing and unforgettable stay.</p>
+            </div>
+
+        
+            <div class="choose-card">
+                
+                <h3><i class="fa-solid fa-headset"></i> 24/7 Support</h3>
+                <p>Our friendly team is always here to help you.</p>
+            </div>
+
+            
+            <div class="choose-card">
+                
+                <h3><i class="fa-solid fa-location-dot"></i> Prime Locations</h3>
+                <p>Stay at the heart of the city and explore nearby attractions.</p>
+            </div>
+
+        
+            <div class="choose-card">
+                
+                <h3><i class="fa-solid fa-shield-halved"></i> Secure Booking</h3>
+                <p>Your personal information and booking details stay protected.</p>
+            </div>    
+        </div>
+    </section>
+
+    <section class="more-section">
+        <div class="more">
+            <h2>Ready for an unforgatable Stay?</h2>
+            <p>Book now and enjoy exclusive deals!</p>
+            <a href="booking.html" class="book-btn">Book Your Stay</a>
+        </div>
+    </section>
+
+    <footer class="footer">
+
+        <div class="footer-container">
+
+        
+            <div class="footer-box">
+                <h3>StayEase</h3>
+                <p>Stay Better. 
+                    Travel Better.<br> 
+                    Experience luxury, 
+                    comfort and <br>unforgettable
+                     moments with us.</p>
+            </div>
+
+       
+            <div class="footer-box">
+                <h3>Quick Links</h3>
+            
+                <a href="index.html">Home</a>
+                <a href="#service">Rooms</a>
+                <a href="#about">About Us</a>
+                <a href="#contact">Contact</a>
+                
+            </div>
+
+        
+            <div class="footer-box" id="contact">
+                <h3>Contact Us</h3>
+                <p><i class="fa-solid fa-phone"></i> +91 98765 43210</p>
+                <p><i class="fa-solid fa-envelope"></i> hello@stayease.com</p>
+                <p><i class="fa-solid fa-location-dot"></i> Kolkata, India</p>
+            </div>
+
+        
+            <div class="footer-box">
+                <h3>Follow Us</h3>
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/in/bibek-das-1b0a4b1b3/"><i class="fa-brands fa-square-linkedin"></i></a>
+                    <a href="https://www.instagram.com/bibekdas.18/"><i class="fa-brands fa-square-instagram"></i></a>
+                    <a href="https://wa.me/916291461093" target="_blank"><i class="fa-brands fa-square-whatsapp"></i></a>
+                </div>        
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 StayEase. All Rights Reserved.</p>
+        </div>
+
+    </footer>
+</body>
+</html>

@@ -1,0 +1,353 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f6f9;
+  color: #1e293b;
+  line-height: 1.5;
+}
+
+/* Navbar đồng bộ trang chủ */
+.navbar {
+  background-color: #12263a;
+  padding: 16px 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  font-size: 26px;
+  font-weight: bold;
+}
+
+.logo-white {
+  color: #ffffff;
+}
+
+.logo-gold {
+  color: #e0bc42;
+}
+
+.nav-links {
+  display: flex;
+  gap: 28px;
+}
+
+.nav-links a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.nav-links a:hover {
+  color: #e0bc42;
+}
+
+.btn-gold {
+  background-color: #e0bc42;
+  color: #111111;
+  text-decoration: none;
+  padding: 10px 26px;
+  border-radius: 999px;
+  font-weight: bold;
+  font-size: 15px;
+  border: none;
+  cursor: pointer;
+  display: inline-block;
+}
+
+.btn-gold:hover {
+  background-color: #cca62f;
+}
+
+/* Banner tiêu đề */
+.page-banner {
+  background-color: #1b3652;
+  color: #ffffff;
+  padding: 36px 20px;
+}
+
+.container {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.back-link {
+  display: inline-block;
+  color: #e0bc42;
+  text-decoration: none;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}
+
+.page-banner h1 {
+  font-size: 32px;
+  margin-bottom: 6px;
+}
+
+.page-banner p {
+  color: #d1d9e6;
+  font-size: 15px;
+}
+
+/* Bố cục 2 cột */
+.booking-layout {
+  display: flex;
+  gap: 28px;
+  align-items: flex-start;
+  padding-top: 32px;
+  padding-bottom: 50px;
+}
+
+.rooms-column {
+  flex: 1.7;
+}
+
+.summary-column {
+  flex: 1;
+}
+
+.section-title {
+  font-size: 20px;
+  color: #12263a;
+  margin-bottom: 16px;
+}
+
+/* Card phòng đã chọn */
+.room-card {
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  display: flex;
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+
+.room-image {
+  width: 220px;
+  min-height: 185px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 15px;
+  flex-shrink: 0;
+}
+
+.room-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Màu nền tạm để chưa cần ảnh vẫn gọn đẹp */
+.img-room-1 {
+  background: linear-gradient(135deg, #2b5876, #4e4376);
+}
+
+.img-room-2 {
+  background: linear-gradient(135deg, #134e5e, #3a7b6f);
+}
+
+.room-details {
+  padding: 18px 20px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.room-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.room-header h3 {
+  font-size: 18px;
+  color: #12263a;
+}
+
+.room-price {
+  font-size: 18px;
+  font-weight: bold;
+  color: #b8911a;
+  white-space: nowrap;
+}
+
+.room-price small {
+  font-size: 13px;
+  color: #64748b;
+  font-weight: normal;
+}
+
+.room-meta {
+  font-size: 13px;
+  color: #64748b;
+}
+
+.room-dates {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.room-dates label {
+  display: flex;
+  flex-direction: column;
+  font-size: 12px;
+  color: #475569;
+  font-weight: bold;
+  gap: 4px;
+}
+
+.room-dates input[type="date"] {
+  padding: 6px 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+.room-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 10px;
+  border-top: 1px solid #e2e8f0;
+}
+
+.subtotal-text {
+  font-size: 14px;
+  color: #334155;
+}
+
+.btn-remove {
+  background-color: transparent;
+  color: #dc2626;
+  border: 1px solid #dc2626;
+  padding: 5px 14px;
+  border-radius: 6px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.btn-remove:hover {
+  background-color: #dc2626;
+  color: #ffffff;
+}
+
+/* Cột tóm tắt & form khách */
+.summary-card {
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  padding: 22px;
+}
+
+.price-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  color: #334155;
+  margin-bottom: 10px;
+}
+
+.price-divider {
+  height: 1px;
+  background-color: #e2e8f0;
+  margin: 14px 0;
+}
+
+.total-row {
+  font-size: 18px;
+  font-weight: bold;
+  color: #12263a;
+  margin-bottom: 22px;
+}
+
+.guest-form h3 {
+  font-size: 16px;
+  color: #12263a;
+  margin-bottom: 12px;
+}
+
+.guest-form label {
+  display: block;
+  font-size: 13px;
+  font-weight: bold;
+  color: #475569;
+  margin-bottom: 4px;
+}
+
+.guest-form input,
+.guest-form textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 14px;
+  margin-bottom: 14px;
+  font-family: inherit;
+}
+
+.guest-form input:focus,
+.guest-form textarea:focus {
+  outline: none;
+  border-color: #12263a;
+}
+
+.btn-confirm {
+  width: 100%;
+  text-align: center;
+  padding: 12px;
+  margin-top: 4px;
+}
+
+/* Footer */
+.footer {
+  background-color: #12263a;
+  color: #cbd5e1;
+  text-align: center;
+  padding: 18px;
+  font-size: 14px;
+}
+
+/* Responsive cho màn hình nhỏ */
+@media (max-width: 850px) {
+  .navbar {
+    padding: 16px 20px;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .booking-layout {
+    flex-direction: column;
+  }
+
+  .room-card {
+    flex-direction: column;
+  }
+
+  .room-image {
+    width: 100%;
+    height: 160px;
+  }
+}

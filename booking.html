@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StayEase - Your Selected Rooms</title>
+  <link rel="stylesheet" href="css/booking.css">
+</head>
+<body>
+
+  <!-- Header đồng bộ với trang chủ -->
+  <header class="navbar">
+    <a href="index.html" class="logo">
+      <svg width="26" height="20" viewBox="0 0 26 20" fill="#e0bc42" aria-hidden="true">
+        <rect x="0" y="3" width="2.5" height="15"/>
+        <rect x="0" y="13" width="26" height="3"/>
+        <rect x="23.5" y="10" width="2.5" height="8"/>
+        <circle cx="7" cy="9.5" r="2.3"/>
+        <path d="M11 7h9a5 5 0 0 1 5 5v1H11V7z"/>
+      </svg>
+      <span class="logo-white">Stay</span><span class="logo-gold">Ease</span>
+    </a>
+
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="index.html#about">About</a>
+      <a href="index.html#service">Service</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+
+    <a href="booking.html" class="btn-gold">Book Your Stay</a>
+  </header>
+
+  <!-- Tiêu đề trang phụ -->
+  <section class="page-banner">
+    <div class="container">
+      <a href="index.html" class="back-link">← Back to Home</a>
+      <h1>Your Selected Rooms</h1>
+      <p>Review your chosen rooms and complete the form below to confirm your stay.</p>
+    </div>
+  </section>
+
+  <!-- Nội dung chính: Danh sách phòng đã chọn + Tóm tắt đặt phòng -->
+  <main class="container booking-layout">
+
+    <!-- Cột trái: Danh sách phòng đã lưu -->
+    <section class="rooms-column">
+      <h2 class="section-title">Selected Rooms (2)</h2>
+
+      <!-- Phòng 1 -->
+      <article class="room-card">
+        <div class="room-image img-room-1">
+          <img src="img/room1.jpg" alt="Deluxe Ocean View Room"> 
+        </div>
+
+        <div class="room-details">
+          <div class="room-header">
+            <h3>Deluxe Ocean View Room</h3>
+            <span class="room-price">$180 <small>/ night</small></span>
+          </div>
+          <p class="room-meta">2 Guests • 1 King Bed • Free Wi-Fi • Breakfast Included</p>
+
+          <div class="room-dates">
+            <label>
+              Check-in
+              <input type="date" value="2026-12-20">
+            </label>
+            <label>
+              Check-out
+              <input type="date" value="2026-12-23">
+            </label>
+          </div>
+
+          <div class="room-footer">
+            <span class="subtotal-text">3 nights • Subtotal: <strong>$540</strong></span>
+            <button type="button" class="btn-remove">Remove</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Phòng 2 -->
+      <article class="room-card">
+        <div class="room-image img-room-2">
+          <img src="img/room2.jpg" alt="Executive Pool Suite"> 
+        </div>
+
+        <div class="room-details">
+          <div class="room-header">
+            <h3>Executive Pool Suite</h3>
+            <span class="room-price">$260 <small>/ night</small></span>
+          </div>
+          <p class="room-meta">4 Guests • 2 Queen Beds • Pool Access • Private Balcony</p>
+
+          <div class="room-dates">
+            <label>
+              Check-in
+              <input type="date" value="2026-12-20">
+            </label>
+            <label>
+              Check-out
+              <input type="date" value="2026-12-22">
+            </label>
+          </div>
+
+          <div class="room-footer">
+            <span class="subtotal-text">2 nights • Subtotal: <strong>$520</strong></span>
+            <button type="button" class="btn-remove">Remove</button>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- Cột phải: Tóm tắt giá và form thông tin khách -->
+    <aside class="summary-column">
+      <div class="summary-card">
+        <h2 class="section-title">Booking Summary</h2>
+
+        <div class="price-row">
+          <span>Deluxe Ocean View (3 nights)</span>
+          <span>$540</span>
+        </div>
+        <div class="price-row">
+          <span>Executive Pool Suite (2 nights)</span>
+          <span>$520</span>
+        </div>
+        <div class="price-row">
+          <span>Taxes & Service Fee (10%)</span>
+          <span>$106</span>
+        </div>
+
+        <div class="price-divider"></div>
+
+        <div class="price-row total-row">
+          <span>Total</span>
+          <span>$1,166</span>
+        </div>
+
+        <form class="guest-form" action="#" method="post">
+          <h3>Guest Details</h3>
+
+          <label for="fullname">Full Name</label>
+          <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" name="phone" placeholder="09xx xxx xxx" required>
+
+          <label for="note">Special Requests (Optional)</label>
+          <textarea id="note" name="note" rows="3" placeholder="Early check-in, extra pillow..."></textarea>
+
+          <button type="submit" class="btn-gold btn-confirm">Confirm Booking</button>
+        </form>
+      </div>
+    </aside>
+
+  </main>
+
+  <!-- Footer đơn giản -->
+  <footer class="footer">
+    <p>© 2026 StayEase. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>

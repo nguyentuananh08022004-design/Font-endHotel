@@ -1,0 +1,207 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f6f9;
+  color: #1e293b;
+  line-height: 1.5;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Navbar đồng bộ */
+.navbar {
+  background-color: #12263a;
+  padding: 16px 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  font-size: 26px;
+  font-weight: bold;
+}
+
+.logo-white {
+  color: #ffffff;
+}
+
+.logo-gold {
+  color: #e0bc42;
+}
+
+.nav-links {
+  display: flex;
+  gap: 28px;
+}
+
+.nav-links a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.nav-links a:hover {
+  color: #e0bc42;
+}
+
+.btn-gold {
+  background-color: #e0bc42;
+  color: #111111;
+  text-decoration: none;
+  padding: 10px 26px;
+  border-radius: 999px;
+  font-weight: bold;
+  font-size: 15px;
+  border: none;
+  cursor: pointer;
+  display: inline-block;
+}
+
+.btn-gold:hover {
+  background-color: #dfaa0c;
+}
+
+/* Vùng giữa chứa form login */
+.login-section {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 48px 20px;
+}
+
+.login-card {
+  background-color: #ffffff;
+  width: 100%;
+  max-width: 420px;
+  padding: 36px 32px;
+  border-radius: 10px;
+  border-top: 4px solid #e0bc42;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+.login-card h1 {
+  font-size: 28px;
+  color: #12263a;
+  text-align: center;
+  margin-bottom: 6px;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: #64748b;
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.form-group {
+  margin-bottom: 16px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 13px;
+  font-weight: bold;
+  color: #475569;
+  margin-bottom: 6px;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 11px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 14px;
+  font-family: inherit;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #12263a;
+}
+
+/* Dòng Remember me & Forgot password */
+.form-options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+  margin-bottom: 22px;
+}
+
+.remember-me {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #475569;
+  cursor: pointer;
+}
+
+.forgot-link {
+  color: #12263a;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.forgot-link:hover {
+  color: #b8911a;
+  text-decoration: underline;
+}
+
+.btn-login {
+  width: 100%;
+  padding: 12px;
+  text-align: center;
+}
+
+/* Dòng chuyển sang đăng ký */
+.register-text {
+  text-align: center;
+  font-size: 14px;
+  color: #64748b;
+  margin-top: 20px;
+}
+
+.register-text a {
+  color: #12263a;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.register-text a:hover {
+  color: #b8911a;
+  text-decoration: underline;
+}
+
+/* Footer luôn nằm đáy màn hình */
+.footer {
+  background-color: #12263a;
+  color: #cbd5e1;
+  text-align: center;
+  padding: 18px;
+  font-size: 14px;
+}
+
+/* Responsive cho màn hình nhỏ */
+@media (max-width: 700px) {
+  .navbar {
+    padding: 16px 20px;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .login-card {
+    padding: 28px 22px;
+  }
+}
